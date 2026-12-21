@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ICMarkets.Api/ICMarkets.Api.csproj" />
+  </Folder>
+</Solution>
