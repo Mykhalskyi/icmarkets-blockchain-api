@@ -1,0 +1,16 @@
+{
+  "name": "DASH.main",
+  "height": 2588543,
+  "hash": "000000000000000bdd251c34b5cabc977eaa1ae44012a2acd2166993e8f9906e",
+  "time": "2026-12-14T10:44:40.844816664Z",
+  "latest_url": "https://api.blockcypher.com/v1/dash/main/blocks/000000000000000bdd251c34b5cabc977eaa1ae44012a2acd2166993e8f9906e",
+  "previous_hash": "0000000000000025924a610d7410baa7f5dae9bc84936f66d0efb0e932559550",
+  "previous_url": "https://api.blockcypher.com/v1/dash/main/blocks/0000000000000025924a610d7410baa7f5dae9bc84936f66d0efb0e932559550",
+  "peer_count": 64,
+  "unconfirmed_count": 995,
+  "high_fee_per_kb": 25386,
+  "medium_fee_per_kb": 13886,
+  "low_fee_per_kb": 8916,
+  "last_fork_height": 2577354,
+  "last_fork_hash": "0000000000000031561241949d46ed97f72a45491c1061d173c40d1426e0af34"
+}
