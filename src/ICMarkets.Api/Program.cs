@@ -1,3 +1,4 @@
+using ICMarkets.Api;
 using ICMarkets.Api.Common.BlockCypher;
 using ICMarkets.Api.Common.Persistence;
 using ICMarkets.Api.Features.FetchBlockchains;
@@ -17,6 +18,10 @@ builder.Services.AddFetchBlockchains();
 builder.Services.AddGetBlockchainHistory();
 builder.Services.AddPolling(builder.Configuration);
 
-var app = builder.Build();
-app.Run();
+builder.Services.AddApi(builder.Configuration);
 
+var app = builder.Build();
+await app.MigrateDatabaseAsync();
+app.UseApi().Run();
+
+public partial class Program;   // lets WebApplicationFactory<Program> start the app in the tests
