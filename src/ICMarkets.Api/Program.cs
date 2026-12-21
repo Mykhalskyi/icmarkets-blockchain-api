@@ -1,6 +1,7 @@
 using ICMarkets.Api.Common.BlockCypher;
 using ICMarkets.Api.Common.Persistence;
 using ICMarkets.Api.Features.FetchBlockchains;
+using ICMarkets.Api.Features.GetBlockchainHistory;
 using ICMarkets.Api.Features.Polling;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -13,6 +14,7 @@ builder.Services.AddBlockCypher(builder.Configuration);
 
 // Vertical slices: each feature registers its own handler and owns its endpoint, models and mapping
 builder.Services.AddFetchBlockchains();
+builder.Services.AddGetBlockchainHistory();
 builder.Services.AddPolling(builder.Configuration);
 
 var app = builder.Build();
