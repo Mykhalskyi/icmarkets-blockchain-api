@@ -3,6 +3,7 @@
     <Project Path="src/ICMarkets.Api/ICMarkets.Api.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/ICMarkets.FunctionalTests/ICMarkets.FunctionalTests.csproj" />
     <Project Path="tests/ICMarkets.UnitTests/ICMarkets.UnitTests.csproj" />
   </Folder>
 </Solution>
