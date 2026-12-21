@@ -1,0 +1,20 @@
+{
+  "name": "ETH.main",
+  "height": 26629812,
+  "hash": "48452a75b6ae1419b19425c13cb33873ec81f30b9b2edd5b28d03f97837c93d3",
+  "time": "2026-12-14T16:48:15.138784559Z",
+  "latest_url": "https://api.blockcypher.com/v1/eth/main/blocks/48452a75b6ae1419b19425c13cb33873ec81f30b9b2edd5b28d03f97837c93d3",
+  "previous_hash": "001dfb3d76556c5bd21ffdb3239f1818387a1b0cc0b57ede4ff3d15ee28c382b",
+  "previous_url": "https://api.blockcypher.com/v1/eth/main/blocks/001dfb3d76556c5bd21ffdb3239f1818387a1b0cc0b57ede4ff3d15ee28c382b",
+  "peer_count": 0,
+  "unconfirmed_count": 25,
+  "high_gas_price": 33258166811,
+  "medium_gas_price": 16865813323,
+  "low_gas_price": 1653614940,
+  "high_priority_fee": 1259745319,
+  "medium_priority_fee": 966620715,
+  "low_priority_fee": 705594540,
+  "base_fee": 307609796,
+  "last_fork_height": 26623749,
+  "last_fork_hash": "2e40d4a8fc6cf4e9450b4c6658cf1456e066168fb00dc9234a10b8d7847bb496"
+}

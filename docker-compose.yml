@@ -1,0 +1,25 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      # optional: export BLOCKCYPHER_TOKEN before `docker compose up` (never commit it)
+      BlockCypher__Token: ${BLOCKCYPHER_TOKEN:-}
+      Polling__MinDelayMilliseconds: ${POLLING_MIN_DELAY_MS:-450000}
+    volumes:
+      - blockchain-data:/data
+    healthcheck:
+      # the runtime image has no curl; bash (not sh) is needed for /dev/tcp
+      test:
+        - CMD
+        - bash
+        - -c
+        - "exec 3<>/dev/tcp/127.0.0.1/8080 && printf 'GET /health HTTP/1.0\\r\\n\\r\\n' >&3 && read -r line <&3 && [[ $$line == *' 200 '* ]]"
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  blockchain-data:

@@ -1,0 +1,16 @@
+{
+  "name": "BTC.main",
+  "height": 980160,
+  "hash": "0000000000000000000173ce104ac22092966c1885411c0b5d42871aca43ef83",
+  "time": "2026-12-14T16:43:58.90264992Z",
+  "latest_url": "https://api.blockcypher.com/v1/btc/main/blocks/0000000000000000000173ce104ac22092966c1885411c0b5d42871aca43ef83",
+  "previous_hash": "00000000000000000000e8fca2c0b13bb605e33249107f47e822fed1d0ff4e9a",
+  "previous_url": "https://api.blockcypher.com/v1/btc/main/blocks/00000000000000000000e8fca2c0b13bb605e33249107f47e822fed1d0ff4e9a",
+  "peer_count": 324,
+  "unconfirmed_count": 4260,
+  "high_fee_per_kb": 3026,
+  "medium_fee_per_kb": 2158,
+  "low_fee_per_kb": 1756,
+  "last_fork_height": 974400,
+  "last_fork_hash": "000000000000000000005c1f917e558adf7d182c64a5f397241bbae68829be6c"
+}

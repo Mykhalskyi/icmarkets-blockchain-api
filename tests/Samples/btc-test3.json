@@ -1,0 +1,16 @@
+{
+  "name": "BTC.test3",
+  "height": 4997970,
+  "hash": "00000000008ea93063b8d2d3d6d2b50e75c42cbd1a734314ba692656d933771e",
+  "time": "2026-12-13T18:31:42.304655201Z",
+  "latest_url": "https://api.blockcypher.com/v1/btc/test3/blocks/00000000008ea93063b8d2d3d6d2b50e75c42cbd1a734314ba692656d933771e",
+  "previous_hash": "00000000005f2e55f682e16f64f43d3c2a0d7d9598de98b48289d2e68622bb9f",
+  "previous_url": "https://api.blockcypher.com/v1/btc/test3/blocks/00000000005f2e55f682e16f64f43d3c2a0d7d9598de98b48289d2e68622bb9f",
+  "peer_count": 73,
+  "unconfirmed_count": 2,
+  "high_fee_per_kb": 11146,
+  "medium_fee_per_kb": 6347,
+  "low_fee_per_kb": 2707,
+  "last_fork_height": 4997086,
+  "last_fork_hash": "0000000000eccda38eef88c5bbb88c53f953b650979166d43fd683db38ae8408"
+}

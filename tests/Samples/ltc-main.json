@@ -1,0 +1,16 @@
+{
+  "name": "LTC.main",
+  "height": 3229943,
+  "hash": "9817bacb73175eb8715bb27e37179f8d8cf8163d80b13b59ed571ff2baded8e9",
+  "time": "2026-12-14T16:43:47.661022323Z",
+  "latest_url": "https://api.blockcypher.com/v1/ltc/main/blocks/9817bacb73175eb8715bb27e37179f8d8cf8163d80b13b59ed571ff2baded8e9",
+  "previous_hash": "008fe0cc9ffda6f6458d345f64260540a1434aa8ce1e009faddfc468fbfd75e8",
+  "previous_url": "https://api.blockcypher.com/v1/ltc/main/blocks/008fe0cc9ffda6f6458d345f64260540a1434aa8ce1e009faddfc468fbfd75e8",
+  "peer_count": 324,
+  "unconfirmed_count": 724,
+  "high_fee_per_kb": 11838,
+  "medium_fee_per_kb": 9358,
+  "low_fee_per_kb": 7427,
+  "last_fork_height": 3228740,
+  "last_fork_hash": "ad357d6e42cf7c4585f795326d3ac987464e5a62ce52869a21a84012ad5d85a7"
+}
